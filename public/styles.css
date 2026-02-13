@@ -1,0 +1,166 @@
+:root {
+  --bg: #f7f2ea;
+  --ink: #1a1a1a;
+  --accent: #d16b2c;
+  --muted: #6b6b6b;
+  --card: #fffaf2;
+  --border: #e6d8c9;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Georgia", "Times New Roman", serif;
+  color: var(--ink);
+  background: radial-gradient(circle at top left, #fff7ec, #f0e6d9 60%);
+}
+
+.page {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 32px 20px 60px;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px;
+  border: 1px solid var(--border);
+  background: linear-gradient(135deg, #fff1e1, #f7e3cf);
+}
+
+.hero h1 {
+  margin: 0 0 8px;
+  font-size: 36px;
+  letter-spacing: 0.5px;
+}
+
+.hero p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.search {
+  margin-top: 24px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  background: var(--card);
+}
+
+#search-form {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: 1fr 220px;
+}
+
+#search-form input,
+#search-form select,
+#search-form button {
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  font-size: 16px;
+}
+
+#search-form button {
+  grid-column: span 2;
+  background: var(--accent);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.checkbox {
+  grid-column: span 2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.status {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.sources,
+.results {
+  margin-top: 24px;
+  padding: 20px;
+  border: 1px solid var(--border);
+  background: var(--card);
+}
+
+#sources {
+  display: grid;
+  gap: 10px;
+}
+
+.source {
+  padding: 10px 12px;
+  border: 1px dashed var(--border);
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 14px;
+}
+
+#results {
+  display: grid;
+  gap: 12px;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  gap: 16px;
+  align-items: center;
+  padding: 14px;
+  border: 1px solid var(--border);
+  background: white;
+}
+
+.card img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border: 1px solid var(--border);
+}
+
+.card h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.card .price {
+  font-weight: bold;
+  font-size: 18px;
+  color: var(--accent);
+}
+
+@media (max-width: 720px) {
+  #search-form {
+    grid-template-columns: 1fr;
+  }
+
+  #search-form button,
+  .checkbox {
+    grid-column: span 1;
+  }
+
+  .card {
+    grid-template-columns: 1fr;
+  }
+}

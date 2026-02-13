@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Busca de produtos</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div>
+          <h1>Busca de produtos</h1>
+          <p>
+            Compare precos e qualidade. Ranking por custo beneficio em varias
+            plataformas.
+          </p>
+        </div>
+      </header>
+
+      <section class="search">
+        <form id="search-form">
+          <input
+            id="query"
+            name="query"
+            type="text"
+            placeholder="Ex: Ghost in the Shell manga portugues"
+            required
+          />
+          <select id="lang">
+            <option value="any">Idioma: qualquer</option>
+            <option value="pt" selected>Idioma: portugues</option>
+          </select>
+          <label class="checkbox">
+            <input id="strict-lang" type="checkbox" checked />
+            Filtrar por idioma (heuristica)
+          </label>
+          <button type="submit">Pesquisar</button>
+        </form>
+        <div id="status" class="status"></div>
+      </section>
+
+      <section class="sources">
+        <h2>Fontes</h2>
+        <div id="sources"></div>
+      </section>
+
+      <section class="results">
+        <h2>Resultados</h2>
+        <div id="results"></div>
+      </section>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
